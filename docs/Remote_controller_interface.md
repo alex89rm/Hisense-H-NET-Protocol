@@ -307,7 +307,7 @@ This message apperead when CYCLE2 was enabled on the master controller under Spa
 |50|0|9|1|1|1|255|241|6|
 
 
-|SRC | CTRL | LEN | DEV_ID |- | DEV_ID |- |- | CAPACITY | IDU MODE | IDU CONFIGURATION | WATER SET TEMP | ? | IDU GAS TEMPERATURE |- | IDU LIQUID TEMPERATURE | ~~WATER OUT PHEX TEMP~~ NOT SURE | WATER INLET TEMP | | | | | | | | |  | CRC |
+|SRC | CTRL | LEN | DEV_ID |- | DEV_ID |- |- | CAPACITY(HP) | IDU MODE | IDU CONFIGURATION | WATER SET TEMP | ? | IDU GAS TEMPERATURE |- | IDU LIQUID TEMPERATURE | ~~WATER OUT PHEX TEMP~~ NOT SURE | WATER INLET TEMP | | | | | | | | |  | CRC |
 |--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|
 |50|0|28|1|1|1|0|255|24|32| *0* |22|24| **16** |129|20| **11** |12|0|0|22|0|62|0|6|0|2|122|
 
