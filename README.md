@@ -6,7 +6,7 @@ This repository documents my reverse engineering work on the Hisense/Hitachi H-N
 Based on that work, I have also built a small batch of ready-to-use HBS Bridge hardware units for integrating Hisense Hi-Therma and Hitachi Air H₂O 400 heat pumps with Home Assistant via MQTT autodiscovery.
 More details are available here:
 
-https://hbscontroller.alessiovaleri.it/
+https://hbsbridge.com/
 
 # Project description 
 This project aims to reverse engineer the H-NET protocol used in the Hi-Therma/Air H₂O 400 unit lineup, allowing direct control of the machines without depending on the proprietary cloud platform. A custom Home Assistant component will be developed too.
